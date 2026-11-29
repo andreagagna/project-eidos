@@ -12,9 +12,9 @@ Read *The Pragmatic Programmer*, then *Accelerate*. Use the first to develop you
 
 ## 2. Systems & Warehousing
 
-Read *Fundamentals of Data Engineering* and *The Data Warehouse Toolkit*. Follow one record from source to consumer, then write down what one row of your fact table represents. To test the model, try two orders and a correction that arrives the next day. For GaiaFlow, use two sensor readings and a revised measurement. Can your model answer both “what did we report yesterday?” and “what do we know now?”
+Read *Fundamentals of Data Engineering* and *The Data Warehouse Toolkit*. Trace one Energy Flex reading into an hourly power report for its asset and operator. Start with two readings, then introduce a replacement and a retroactive change of operator. Can you reproduce what Monday's dashboard showed after learning about both changes?
 
-**A02 — GaiaFlow Core Dataflow.** Keep the dataflow sketch and a small dimensional model with example rows and a query. To explore database internals, compare the query plan before and after adding an index, then measure the cost of inserting rows.
+**A02 — Energy Flex Operator Hourly Power.** Keep the dataflow sketch, the grain and expected rows at each cutoff, and the query that reproduces them. To explore database internals, compare the query plan before and after adding an index, then measure the cost of inserting rows.
 
 ## 3. Distributed Processing
 
@@ -26,7 +26,7 @@ Read *Designing Data-Intensive Applications* and *Spark: The Definitive Guide*. 
 
 Read *Kafka: The Definitive Guide*, with *Streaming Systems* as an optional follow-up. Give the pipeline a concrete freshness requirement. Would a scheduled batch meet it? What cost and recovery responsibilities would continuous ingestion add?
 
-**A03 — streaming component.** Build the Kafka → Exasol demo and its orchestration DAG. Keep a run log showing how it recovers from an interruption. To close Year 1, try the design on an unfamiliar dataset and record which assumption you had to revise.
+**A03 — streaming component.** Build the Kafka ingestion demo and its orchestration DAG. Choose a sink that fits the recovery exercise. Exasol is optional. Keep a run log showing how the pipeline recovers from an interruption. To close Year 1, try the design on an unfamiliar dataset and record which assumption you had to revise.
 
 ## Keeping your place
 

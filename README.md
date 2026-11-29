@@ -7,7 +7,7 @@
 
 **Eidos** is a place to practice designing data systems and keep evidence of the decisions behind them. The [Year 1 roadmap](docs/year1_plan.md) moves through craft, warehousing, distributed processing, and streaming at a pace that fits the time available.
 
-The [project brief](docs/project_brief.md) summarizes the scope, readings, and learning method, and describes the proposed hands-on companion.
+The [project brief](docs/project_brief.md) summarizes the scope, readings, and learning method and maps each engineering discipline to an existing project.
 
 ## Using the roadmap
 

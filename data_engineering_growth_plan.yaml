@@ -40,7 +40,7 @@ reviews:
     books: [DE07]
     optional_reading: Streaming Systems
     artifact: A03
-    ready_when: You have set a freshness target, recorded recovery in the Kafka-to-Exasol pipeline, and tried the design on another dataset.
+    ready_when: You have set a freshness target, recorded recovery from Kafka ingestion through the chosen sink, and tried the design on another dataset.
     question: Would scheduled batches meet the target, and which assumption changed when you tried the other dataset?
     review_link: null
 
@@ -106,7 +106,7 @@ books:
   status:
     started: null
     completed: null
-  notes: Sketch how GaiaFlow handles one sensor reading, then trace a revised measurement through the same path.
+  notes: Trace one Energy Flex reading from ingestion to its operator's hourly report. Show where the platform records when it learned of a revision.
 - id: DE04
   pillar: II
   title: The Data Warehouse Toolkit
@@ -162,7 +162,7 @@ books:
   status:
     started: null
     completed: null
-  notes: Trace an interrupted Kafka-to-Exasol run through recovery. Use another dataset to test where the design stops fitting.
+  notes: Trace an interrupted Kafka run through recovery at the sink. Use another dataset to test where the design stops fitting.
 
 artifacts:
 - id: A01
@@ -176,15 +176,15 @@ artifacts:
   status: planned
   proof: A before-and-after example, a commit-to-deployment timeline, and the dashboard measure chosen from that trace.
 - id: A02
-  name: GaiaFlow Core Dataflow
+  name: Energy Flex Operator Hourly Power
   related_books:
   - DE03
   - DE04
-  repo: null
+  repo: https://github.com/andreagagna/data-engineeering-frontier-lab
   type: repo
-  description: Source-to-consumer dataflow and a dimensional model for corrected GaiaFlow measurements.
+  description: Reproduce hourly mean power per operator and asset as known at a chosen report cutoff.
   status: planned
-  proof: Dataflow sketch, example rows at the stated grain, and query results before and after a correction.
+  proof: A dataflow sketch, example rows at the stated grain, and expected report rows at each cutoff before and after a reading replacement and a retroactive handover.
 - id: A03
   name: Spark & Kafka Integration Demo
   related_books:
@@ -193,7 +193,7 @@ artifacts:
   - DE07
   repo: null
   type: repo
-  description: A Spark batch pipeline extended with Kafka ingestion, an Exasol sink, and an orchestration DAG.
+  description: A Spark batch pipeline extended with Kafka ingestion, a sink, and an orchestration DAG. Exasol is an optional sink.
   status: planned
   proof: >-
     For the batch stage, keep the runnable ETL, a replay test, and the recovery decision.
