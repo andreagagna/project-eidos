@@ -31,4 +31,4 @@ The YAML plan records books, checkpoints, planned artifacts, and links to learni
 | Machine learning | Draw on prior segmentation pipeline experience. Revisit forecasting when a target role warrants it and historical inputs can be reconstructed as of prediction time. |
 | Applied AI and evaluation | CineSieve is a candidate for the following quarter. Compare a corrected title-matching baseline with model suggestions on held-out titles, including false matches and abstentions. |
 
-Keep timed interview drills in the private practice archive. When a project result supports a checkpoint, link the specific commit, run, or decision from Eidos and say what it demonstrates.
+Keep company-specific prompts, timed attempts, and examiner feedback in the private Data Engineering Interview Practice repository. Frontier Lab also hosts standalone exercises that use its capstone fixtures. When a result supports a checkpoint, link the specific commit, run, or decision from Eidos and say what it demonstrates. [Data Engineering Interview Practice (private)](https://github.com/andreagagna/data-engineering-interview-practice)
